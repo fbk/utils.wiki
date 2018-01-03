@@ -51,7 +51,7 @@ git checkout develop
 git merge release-$THIS_VERSION
 git push
 git branch -d release-$THIS_VERSION
-git tag -a $KS_VERSION -m "Version $THIS_VERSION" master
+git tag -a $THIS_VERSION -m "Version $THIS_VERSION" master
 git push --tags
 ```
 
