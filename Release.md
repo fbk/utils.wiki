@@ -4,6 +4,7 @@ Check that the active branch is `develop`:
 ```
 git status
 ```
+You should see a line containing `On branch develop`. If not, run `git checkout develop`.
 
 Find all references to `SNAPSHOT` dependencies in the code.
 ```
