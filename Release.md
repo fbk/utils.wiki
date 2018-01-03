@@ -35,7 +35,8 @@ mvn versions:set -DnewVersion=$THIS_VERSION
 git commit -a -m "Release $THIS_VERSION"
 ```
 
-Deploy on Maven Central (see [here](see http://central.sonatype.org/pages/apache-maven.html)).
+You can double-check that there are no `SNAPSHOT` left: `find . -name 'pom.xml' -exec cat {} \; | grep -C 1 SNAPSHOT`.
+After that, deploy on Maven Central (see [here](see http://central.sonatype.org/pages/apache-maven.html)).
 ```
 mvn clean package install -DskipTests
 mvn clean deploy -DskipTests -Prelease
