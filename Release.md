@@ -8,9 +8,9 @@ You should see a line containing `On branch develop`. If not, run `git checkout 
 
 Find all references to `SNAPSHOT` dependencies in the code.
 ```
-find . -name 'pom.xml' -exec cat {} \; | grep SNAPSHOT
+find . -name 'pom.xml' -exec cat {} \; | grep -C 1 SNAPSHOT
 ```
-You should get only the ones related to the current project (main module and sub modules).
+You should get only the lines related to the current project (main module and sub modules).
 
 Set environment variables.
 ```
