@@ -4,7 +4,14 @@ Check that the active branch is `develop`:
 ```
 git status
 ```
-You should see a line containing `On branch develop`. If not, run `git checkout develop`.
+You should see a text like this:
+```
+On branch develop
+Your branch is up to date with 'origin/develop'.
+
+nothing to commit, working tree clean
+```
+If not, run `git checkout develop`.
 
 Find all references to `SNAPSHOT` dependencies in the code.
 ```
